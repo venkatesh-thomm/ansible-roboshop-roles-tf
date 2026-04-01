@@ -35,8 +35,6 @@ This Ansible project automates the **installation, configuration, and deployment
 
 ---
 
-
-
 ### Run  Components
 
 
