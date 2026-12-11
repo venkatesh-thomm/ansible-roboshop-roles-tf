@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    ami_id: ami-09c813fb71547fc4f
+    ami_id: ami-0055977a6e828a4f4
     sg_id: sg-07c8acf3fa6b923fa # replace with your SG ID
     zone_id: "Z0948150OFPSYTNVYZOY" # replace with your ID
     domain_name: "venkatesh.fun"
